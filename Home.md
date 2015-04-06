@@ -1,0 +1,1 @@
+Welcome to the VocaDB-App wiki!
