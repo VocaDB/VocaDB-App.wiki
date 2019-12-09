@@ -1,5 +1,3 @@
-# Using fastlane to deploy app
-
 **Android**
 
 - Increase version in `android/app/src/build.gradle`
